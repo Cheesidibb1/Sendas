@@ -1,0 +1,24 @@
+{
+  "name": "sendas",
+  "version": "1.0.0",
+  "description": "Share bike rides with privacy-first start/end blur",
+  "private": true,
+  "main": "server/index.js",
+  "scripts": {
+    "start": "node server/index.js",
+    "test": "node --test test/*.test.js",
+    "make-admin": "node scripts/make-admin.js"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "dependencies": {
+    "@tesseract.js-data/eng": "^1.0.0",
+    "fast-xml-parser": "^5.12.1",
+    "fit-file-parser": "^7.0.0",
+    "jpeg-js": "^0.4.4",
+    "leaflet": "^1.9.4",
+    "pngjs": "^7.0.0",
+    "tesseract.js": "^7.0.0"
+  }
+}
